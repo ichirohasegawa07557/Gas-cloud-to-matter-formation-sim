@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "n_gas": 110,
+  "n_dust": 40,
+  "frames_cloud": 12,
+  "frames_collapse": 14,
+  "frames_star": 14,
+  "frames_supernova": 12,
+  "frames_dust": 14,
+  "frames_planetesimal": 14,
+  "initial_cloud_radius": 3.8,
+  "collapse_radius": 0.55,
+  "metallicity_initial": 0.0001,
+  "star_ignition_density": 0.72,
+  "enable_supernova_enrichment": true,
+  "enable_dust_condensation": true,
+  "enable_planetesimal_growth": true,
+  "animate": true
+}

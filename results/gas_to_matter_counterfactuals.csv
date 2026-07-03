@@ -1,0 +1,7 @@
+scenario,max_formation_probability,final_formation_probability,final_metallicity,final_dust_fraction,final_matter_fraction,max_radiation
+factual,0.7014,0.7014,0.65,0.7,0.9,1.0
+do_no_supernova_enrichment,0.5671999999999999,0.5671999999999999,0.04,0.7,0.9,1.0
+do_no_dust_condensation,0.5314000000000001,0.5314000000000001,0.65,0.02,0.9,1.0
+do_no_planetesimal_growth,0.441,0.4144,0.65,0.7,0.08,1.0
+do_low_initial_metallicity,0.7014,0.7014,0.65,0.7,0.9,1.0
+do_high_density,0.7014,0.7014,0.65,0.7,0.9,1.0

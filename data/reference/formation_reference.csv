@@ -1,0 +1,7 @@
+quantity,value,unit,source
+hydrogen_mass_fraction_primordial,0.75,fraction,standard cosmology approximation
+helium_mass_fraction_primordial,0.25,fraction,standard cosmology approximation
+first_matter_pathway,gas cloud -> gravitational collapse -> star -> nucleosynthesis -> supernova -> dust -> planetesimal,description,astrophysics overview
+star_formation_key_condition,gravity overcomes pressure support,description,Jeans collapse concept
+heavy_element_origin,stellar nucleosynthesis and supernova enrichment,description,nuclear astrophysics
+dust_origin,condensation of enriched gas into grains,description,interstellar medium model
